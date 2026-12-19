@@ -32,6 +32,12 @@ Do classifiers recognize the object or its surroundings? Our two-person study ke
 
 [Explore the pairs](https://github.com/yirenyinjiuzui/background-robustness#try-the-viewer) · [Test the explanations](https://github.com/yirenyinjiuzui/background-robustness#test-the-explanations) · [Reproduce the results](https://github.com/yirenyinjiuzui/background-robustness#reproduce-the-numbers)
 
+### [SMS Filter Lab](https://github.com/yirenyinjiuzui/sms-classification) · Text classification
+
+How often would a filter flag a normal message? I compared 16 configurations for normal, spam and phishing texts. On **1,493 validation messages**, my two-SVM ensemble caught **278 of 294** unwanted texts with **one false alarm**. Of those 278 warnings, 27 identified the wrong subtype.
+
+[Explore the errors](https://github.com/yirenyinjiuzui/sms-classification#explore-the-errors) · [Compare models](https://github.com/yirenyinjiuzui/sms-classification#compare-models) · [Reproduce the results](https://github.com/yirenyinjiuzui/sms-classification#reproduce-the-results)
+
 ### [High Star News](https://github.com/yirenyinjiuzui/high-star-news) · Open-source guides
 
 I write short guides in English and Chinese about which tools to try and how to get started. Here are the three latest editions.
