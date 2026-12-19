@@ -38,6 +38,12 @@ How often would a filter flag a normal message? I compared 16 configurations for
 
 [Explore the errors](https://github.com/yirenyinjiuzui/sms-classification#explore-the-errors) · [Compare models](https://github.com/yirenyinjiuzui/sms-classification#compare-models) · [Reproduce the results](https://github.com/yirenyinjiuzui/sms-classification#reproduce-the-results)
 
+### [Plot Atlas](https://github.com/yirenyinjiuzui/visualisation-lab) · Data visualisation
+
+Can you trust the distances on a scatter plot? I wrote 19 plotting scripts for a team project and revisited its K-means example. Projecting seven indicators onto two dimensions preserved **34.19% of the variance**. For **41 of 200 points**, a different cluster centre appeared closest.
+
+[Explore the charts](https://github.com/yirenyinjiuzui/visualisation-lab#explore-the-charts) · [Check the projection](https://github.com/yirenyinjiuzui/visualisation-lab#check-the-projection) · [Rebuild the viewer](https://github.com/yirenyinjiuzui/visualisation-lab#rebuild-the-viewer)
+
 ### [High Star News](https://github.com/yirenyinjiuzui/high-star-news) · Open-source guides
 
 I write short guides in English and Chinese about which tools to try and how to get started. Here are the three latest editions.
