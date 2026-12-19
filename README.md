@@ -1,52 +1,32 @@
 ![Jianheng Qiao · AI engineering and model evaluation in Hong Kong. Two concurrent saves return HTTP 200 and 409.](header.svg)
 
-I’m an MSc student in Artificial Intelligence at City University of Hong Kong. I build tools for reviewing AI suggestions and test how well models flag risky code.
+I’m Jianheng Qiao, an MSc student in Artificial Intelligence at City University of Hong Kong. I build tools that let people review AI suggestions and measure where models make mistakes.
 
-### [Jobwork](https://github.com/yirenyinjiuzui/Jobwork) · Local application tracker
+## Selected work
 
-What if two tabs save the same profile revision? One save succeeds (200) and the other returns a conflict (409). I built Jobwork with Codex using Python, SQLite and JavaScript.
+**[Jobwork](https://github.com/yirenyinjiuzui/Jobwork) · Python, SQLite, JavaScript**  
+I built a local application tracker with Codex. It matches job requirements to résumé evidence and previews edits before filling forms. [See how it protects manual edits](https://github.com/yirenyinjiuzui/Jobwork/blob/1b8e33d7cb1936fc7900aa46b1c9a8cd583bccc1/tests/test_ui.mjs#L531-L569) and [handles concurrent saves](https://github.com/yirenyinjiuzui/Jobwork/blob/1b8e33d7cb1936fc7900aa46b1c9a8cd583bccc1/tests/test_server.py#L685-L701).
 
-[Concurrent save test](https://github.com/yirenyinjiuzui/Jobwork/blob/1b8e33d7cb1936fc7900aa46b1c9a8cd583bccc1/tests/test_server.py#L685-L701) · [Manual edit protection](https://github.com/yirenyinjiuzui/Jobwork/blob/1b8e33d7cb1936fc7900aa46b1c9a8cd583bccc1/tests/test_ui.mjs#L531-L569) · [Agent review rules](https://github.com/yirenyinjiuzui/Jobwork/blob/1b8e33d7cb1936fc7900aa46b1c9a8cd583bccc1/skills/job-workbench-review/SKILL.md)
+**[BugScope Nexus](https://github.com/yirenyinjiuzui/bugscope-nexus) · CodeBERT, FastAPI, Streamlit**  
+For my capstone I ranked Java commits for review. Across three runs on 656 JDT commits, **71.7%** of the highest-risk quarter had defect labels, versus **50.6%** overall. [Study results](https://github.com/yirenyinjiuzui/bugscope-nexus#if-you-can-review-one-commit-in-four) · [Run the replay demo](https://github.com/yirenyinjiuzui/bugscope-nexus#run-the-demo)
 
-### [BugScope Nexus](https://github.com/yirenyinjiuzui/bugscope-nexus) · Java defect prediction
+**[FLAN-T5 Evaluation](https://github.com/yirenyinjiuzui/flan-t5-evaluation) · LoRA, question answering**  
+Our team compared three methods on 1,007 questions. My paired analysis shows why LoRA gained 22 exact matches on 350 passage questions. **18 of the 22** came from correctly declining unsupported questions. [See the trade-off](https://github.com/yirenyinjiuzui/flan-t5-evaluation#explore-the-results) · [Download ZIP](https://codeload.github.com/yirenyinjiuzui/flan-t5-evaluation/zip/refs/heads/main)
 
-For my undergraduate capstone, I built a bilingual FastAPI and Streamlit app that scores Java commits for review. In three separate offline runs on 656 JDT commits, **71.7%** of the highest-risk quarter carried defect labels, compared with **50.6%** overall.
+## More experiments
 
-[Run the demo](https://github.com/yirenyinjiuzui/bugscope-nexus#run-the-demo) · [Experiment results](https://github.com/yirenyinjiuzui/bugscope-nexus#if-you-can-review-one-commit-in-four) · [Check the numbers](https://github.com/yirenyinjiuzui/bugscope-nexus#check-the-numbers)
+| Project | What to explore | Offline |
+| --- | --- | --- |
+| [Instance Search](https://github.com/yirenyinjiuzui/image-retrieval) | See geometric reranking in 12 scenes. [Compare the 28,493-image study](https://github.com/yirenyinjiuzui/image-retrieval#the-original-study). | [ZIP](https://codeload.github.com/yirenyinjiuzui/image-retrieval/zip/refs/heads/main) |
+| [Plot Atlas](https://github.com/yirenyinjiuzui/visualisation-lab) | [Why 41 of 200 points](https://github.com/yirenyinjiuzui/visualisation-lab#check-the-projection) look closer to a different centre after projection. | [ZIP](https://codeload.github.com/yirenyinjiuzui/visualisation-lab/zip/refs/heads/main) |
+| [Background Shift](https://github.com/yirenyinjiuzui/background-robustness) | Our team changed backgrounds for 4,050 foregrounds. [Compare four explanation methods](https://github.com/yirenyinjiuzui/background-robustness#test-the-explanations). | [ZIP](https://codeload.github.com/yirenyinjiuzui/background-robustness/zip/refs/heads/main) |
+| [SMS Filter Lab](https://github.com/yirenyinjiuzui/sms-classification) | [Inspect validation errors](https://github.com/yirenyinjiuzui/sms-classification#explore-the-errors) behind 278 warnings on 294 unwanted texts and one false alarm. | [ZIP](https://codeload.github.com/yirenyinjiuzui/sms-classification/zip/refs/heads/main) |
 
-### [Instance Search](https://github.com/yirenyinjiuzui/image-retrieval) · Image retrieval
+Extract a ZIP and open `explore.html` (or `demo.html` for Instance Search). The viewers work offline in English and Chinese.
 
-Can you find two specific posters in the same scene? I built a bilingual demo that shows how geometric matching changes the ranking. In a separate study of **28,493 images**, I compared RootSIFT–VLAD with DINOv2 and checked that refining boxes with MobileSAM preserved all 50 top-ten lists.
+## [High Star News](https://github.com/yirenyinjiuzui/high-star-news)
 
-[Try the offline demo](https://github.com/yirenyinjiuzui/image-retrieval#try-the-demo) · [How ranking works](https://github.com/yirenyinjiuzui/image-retrieval#how-ranking-works) · [Study results](https://github.com/yirenyinjiuzui/image-retrieval#the-original-study)
-
-### [FLAN-T5 Evaluation](https://github.com/yirenyinjiuzui/flan-t5-evaluation) · Question answering
-
-When should a model decline to answer? Our three-person team compared zero-shot, one-shot and LoRA on **1,007 questions**. On 350 passage questions, LoRA gained 22 exact matches over zero-shot. Correct declines accounted for 18 of that gain, but the model also declined 19 more answerable questions.
-
-[Explore paired results](https://github.com/yirenyinjiuzui/flan-t5-evaluation#explore-the-results) · [Compare tasks](https://github.com/yirenyinjiuzui/flan-t5-evaluation#three-tasks-one-test-set) · [Score your predictions](https://github.com/yirenyinjiuzui/flan-t5-evaluation#score-your-own-predictions)
-
-### [Background Shift](https://github.com/yirenyinjiuzui/background-robustness) · Explainable AI
-
-Do classifiers recognize the object or its surroundings? Our two-person study kept **4,050 foregrounds** fixed and changed the backgrounds. Accuracy fell by **4.72 percentage points** for ResNet-50 and **6.25** for ConvNeXt-Tiny. We also tested how well four explanation methods identified regions that affected each prediction.
-
-[Explore the pairs](https://github.com/yirenyinjiuzui/background-robustness#try-the-viewer) · [Test the explanations](https://github.com/yirenyinjiuzui/background-robustness#test-the-explanations) · [Reproduce the results](https://github.com/yirenyinjiuzui/background-robustness#reproduce-the-numbers)
-
-### [SMS Filter Lab](https://github.com/yirenyinjiuzui/sms-classification) · Text classification
-
-How often would a filter flag a normal message? I compared 16 configurations for normal, spam and phishing texts. On **1,493 validation messages**, my two-SVM ensemble caught **278 of 294** unwanted texts with **one false alarm**. Of those 278 warnings, 27 identified the wrong subtype.
-
-[Explore the errors](https://github.com/yirenyinjiuzui/sms-classification#explore-the-errors) · [Compare models](https://github.com/yirenyinjiuzui/sms-classification#compare-models) · [Reproduce the results](https://github.com/yirenyinjiuzui/sms-classification#reproduce-the-results)
-
-### [Plot Atlas](https://github.com/yirenyinjiuzui/visualisation-lab) · Data visualisation
-
-Can you trust the distances on a scatter plot? I wrote 19 plotting scripts for a team project and revisited its K-means example. Projecting seven indicators onto two dimensions preserved **34.19% of the variance**. For **41 of 200 points**, a different cluster centre appeared closest.
-
-[Explore the charts](https://github.com/yirenyinjiuzui/visualisation-lab#explore-the-charts) · [Check the projection](https://github.com/yirenyinjiuzui/visualisation-lab#check-the-projection) · [Rebuild the viewer](https://github.com/yirenyinjiuzui/visualisation-lab#rebuild-the-viewer)
-
-### [High Star News](https://github.com/yirenyinjiuzui/high-star-news) · Open-source guides
-
-I write short guides in English and Chinese about which tools to try and how to get started. Here are the three latest editions.
+I write short guides in English and Chinese to help people choose open-source tools.
 
 <!-- recent-reports:start -->
 - [2026-12-19](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-19.md) · scrcpy, Deskflow, RustDesk, Sunshine, Moonlight PC
