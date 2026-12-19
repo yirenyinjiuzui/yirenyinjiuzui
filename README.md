@@ -14,6 +14,12 @@ For my undergraduate capstone, I built a bilingual FastAPI and Streamlit app tha
 
 [Run the demo](https://github.com/yirenyinjiuzui/bugscope-nexus#run-the-demo) · [Experiment results](https://github.com/yirenyinjiuzui/bugscope-nexus#if-you-can-review-one-commit-in-four) · [Check the numbers](https://github.com/yirenyinjiuzui/bugscope-nexus#check-the-numbers)
 
+### [Instance Search](https://github.com/yirenyinjiuzui/image-retrieval) · Image retrieval
+
+Can you find two specific posters in the same scene? I built a bilingual demo that shows how geometric matching changes the ranking. In a separate study of **28,493 images**, I compared RootSIFT–VLAD with DINOv2 and checked that refining boxes with MobileSAM preserved all 50 top-ten lists.
+
+[Try the offline demo](https://github.com/yirenyinjiuzui/image-retrieval#try-the-demo) · [How ranking works](https://github.com/yirenyinjiuzui/image-retrieval#how-ranking-works) · [Study results](https://github.com/yirenyinjiuzui/image-retrieval#the-original-study)
+
 ### [High Star News](https://github.com/yirenyinjiuzui/high-star-news) · Open-source guides
 
 I write short guides in English and Chinese about which tools to try and how to get started. Here are the three latest editions.
