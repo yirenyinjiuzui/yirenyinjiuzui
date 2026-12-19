@@ -20,6 +20,12 @@ Can you find two specific posters in the same scene? I built a bilingual demo th
 
 [Try the offline demo](https://github.com/yirenyinjiuzui/image-retrieval#try-the-demo) · [How ranking works](https://github.com/yirenyinjiuzui/image-retrieval#how-ranking-works) · [Study results](https://github.com/yirenyinjiuzui/image-retrieval#the-original-study)
 
+### [FLAN-T5 Evaluation](https://github.com/yirenyinjiuzui/flan-t5-evaluation) · Question answering
+
+When should a model decline to answer? Our three-person team compared zero-shot, one-shot and LoRA on **1,007 questions**. On 350 passage questions, LoRA gained 22 exact matches over zero-shot. Correct declines accounted for 18 of that gain, but the model also declined 19 more answerable questions.
+
+[Explore paired results](https://github.com/yirenyinjiuzui/flan-t5-evaluation#explore-the-results) · [Compare tasks](https://github.com/yirenyinjiuzui/flan-t5-evaluation#three-tasks-one-test-set) · [Score your predictions](https://github.com/yirenyinjiuzui/flan-t5-evaluation#score-your-own-predictions)
+
 ### [High Star News](https://github.com/yirenyinjiuzui/high-star-news) · Open-source guides
 
 I write short guides in English and Chinese about which tools to try and how to get started. Here are the three latest editions.
