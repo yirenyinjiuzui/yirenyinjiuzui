@@ -26,6 +26,12 @@ When should a model decline to answer? Our three-person team compared zero-shot,
 
 [Explore paired results](https://github.com/yirenyinjiuzui/flan-t5-evaluation#explore-the-results) · [Compare tasks](https://github.com/yirenyinjiuzui/flan-t5-evaluation#three-tasks-one-test-set) · [Score your predictions](https://github.com/yirenyinjiuzui/flan-t5-evaluation#score-your-own-predictions)
 
+### [Background Shift](https://github.com/yirenyinjiuzui/background-robustness) · Explainable AI
+
+Do classifiers recognize the object or its surroundings? Our two-person study kept **4,050 foregrounds** fixed and changed the backgrounds. Accuracy fell by **4.72 percentage points** for ResNet-50 and **6.25** for ConvNeXt-Tiny. We also tested how well four explanation methods identified regions that affected each prediction.
+
+[Explore the pairs](https://github.com/yirenyinjiuzui/background-robustness#try-the-viewer) · [Test the explanations](https://github.com/yirenyinjiuzui/background-robustness#test-the-explanations) · [Reproduce the results](https://github.com/yirenyinjiuzui/background-robustness#reproduce-the-numbers)
+
 ### [High Star News](https://github.com/yirenyinjiuzui/high-star-news) · Open-source guides
 
 I write short guides in English and Chinese about which tools to try and how to get started. Here are the three latest editions.
