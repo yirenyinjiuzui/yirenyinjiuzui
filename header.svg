@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="t d">
+<title id="t">Jianheng Qiao · AI engineering in Hong Kong</title>
+<desc id="d">Jobwork handles two concurrent saves from one revision. One succeeds with HTTP 200. The conflicting write gets HTTP 409.</desc>
+<defs><pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#6282ad" opacity=".42"/></pattern></defs>
+<rect width="1200" height="284" fill="#0c203b" rx="14"/>
+<rect x="597" y="14" width="584" height="256" fill="url(#dots)"/>
+<g font-family="Consolas, Liberation Mono, monospace" font-size="20" font-weight="bold">
+<path d="M51 60h24m-12-12v24M86 60h24" stroke="#7fe1d2" stroke-width="4"/>
+<text x="127" y="67" fill="#89e7d7" letter-spacing="2">HONG KONG</text>
+</g>
+<text x="47" y="159" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700" fill="#fff" font-size="72" letter-spacing="-2.6">Jianheng Qiao</text>
+<text x="52" y="222" fill="#d0dcf2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30">AI engineering &amp; model evaluation</text>
+<g fill="none" stroke-linecap="round" stroke-width="5">
+<path d="M633 140H737" stroke="#c0cfee"/>
+<path d="M737 140C818 140 777 72 862 72H978" stroke="#7fe1d2"/>
+<path d="M737 140C818 140 777 208 862 208H978" stroke="#ffb17c"/>
+<circle cx="651" cy="140" r="11" stroke="#c0cfee" fill="#0c203b"/>
+<circle cx="737" cy="140" r="11" stroke="#c0cfee" fill="#0c203b"/>
+<circle cx="863" cy="72" r="10" stroke="#7fe1d2" fill="#0c203b"/>
+<circle cx="863" cy="208" r="10" stroke="#ffb17c" fill="#0c203b"/>
+</g>
+<g font-family="Consolas, Liberation Mono, monospace" font-weight="bold" font-size="27">
+<rect x="971" y="41" width="158" height="62" fill="#7fe1d2" rx="31"/>
+<rect x="971" y="177" width="158" height="62" fill="#ffb17c" rx="31"/>
+<path d="M1002 72l8 8 15-17m-21 137 16 16m0-16-16 16" fill="none" stroke="#0c203b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1044" y="81" fill="#0c203b">200</text><text x="1044" y="217" fill="#0c203b">409</text>
+</g></svg>
