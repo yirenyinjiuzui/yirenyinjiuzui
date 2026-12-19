@@ -15,10 +15,10 @@ Our team compared three methods on 1,007 questions. My paired analysis shows why
 
 ## More experiments
 
-| Project | What to explore | Offline |
+| Project | What to explore | Demo |
 | --- | --- | --- |
-| [Instance Search](https://github.com/yirenyinjiuzui/image-retrieval) | See geometric reranking in 12 scenes. [Compare the 28,493-image study](https://github.com/yirenyinjiuzui/image-retrieval#the-original-study). | [ZIP](https://codeload.github.com/yirenyinjiuzui/image-retrieval/zip/refs/heads/main) |
-| [Plot Atlas](https://github.com/yirenyinjiuzui/visualisation-lab) | [Why 41 of 200 points](https://github.com/yirenyinjiuzui/visualisation-lab#check-the-projection) look closer to a different centre after projection. | [ZIP](https://codeload.github.com/yirenyinjiuzui/visualisation-lab/zip/refs/heads/main) |
+| [Instance Search](https://github.com/yirenyinjiuzui/image-retrieval) | See geometric reranking in 12 scenes. [Compare the 28,493-image study](https://github.com/yirenyinjiuzui/image-retrieval#the-original-study). | [Live](https://yirenyinjiuzui.github.io/image-retrieval/) · [ZIP](https://codeload.github.com/yirenyinjiuzui/image-retrieval/zip/refs/heads/main) |
+| [Plot Atlas](https://github.com/yirenyinjiuzui/visualisation-lab) | [Why 41 of 200 points](https://github.com/yirenyinjiuzui/visualisation-lab#check-the-projection) look closer to a different centre after projection. | [Live](https://yirenyinjiuzui.github.io/visualisation-lab/) · [ZIP](https://codeload.github.com/yirenyinjiuzui/visualisation-lab/zip/refs/heads/main) |
 | [Background Shift](https://github.com/yirenyinjiuzui/background-robustness) | Our team changed backgrounds for 4,050 foregrounds. [Compare four explanation methods](https://github.com/yirenyinjiuzui/background-robustness#test-the-explanations). | [ZIP](https://codeload.github.com/yirenyinjiuzui/background-robustness/zip/refs/heads/main) |
 | [SMS Filter Lab](https://github.com/yirenyinjiuzui/sms-classification) | [Inspect validation errors](https://github.com/yirenyinjiuzui/sms-classification#explore-the-errors) behind 278 warnings on 294 unwanted texts and one false alarm. | [ZIP](https://codeload.github.com/yirenyinjiuzui/sms-classification/zip/refs/heads/main) |
 
