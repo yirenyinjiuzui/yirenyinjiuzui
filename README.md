@@ -1,0 +1,25 @@
+![Jianheng Qiao · AI engineering and model evaluation in Hong Kong. Two concurrent saves return HTTP 200 and 409.](header.svg)
+
+I’m an MSc student in Artificial Intelligence at City University of Hong Kong. I build tools for reviewing AI suggestions and test how well models flag risky code.
+
+### [Jobwork](https://github.com/yirenyinjiuzui/Jobwork) · Local application tracker
+
+What if two tabs save the same profile revision? One save succeeds (200) and the other returns a conflict (409). I built Jobwork with Codex using Python, SQLite and JavaScript.
+
+[Concurrent save test](https://github.com/yirenyinjiuzui/Jobwork/blob/1b8e33d7cb1936fc7900aa46b1c9a8cd583bccc1/tests/test_server.py#L685-L701) · [Manual edit protection](https://github.com/yirenyinjiuzui/Jobwork/blob/1b8e33d7cb1936fc7900aa46b1c9a8cd583bccc1/tests/test_ui.mjs#L531-L569) · [Agent review rules](https://github.com/yirenyinjiuzui/Jobwork/blob/1b8e33d7cb1936fc7900aa46b1c9a8cd583bccc1/skills/job-workbench-review/SKILL.md)
+
+### BugScope Nexus · Java defect prediction
+
+For my undergraduate capstone, I built a bilingual FastAPI and Streamlit app that scores Java commits for review. Across three runs on 656 JDT commits, **71.7%** of the highest-risk quarter carried defect labels, compared with **50.6%** overall.
+
+### [High Star News](https://github.com/yirenyinjiuzui/high-star-news) · Open-source guides
+
+I write short guides in English and Chinese about which tools to try and how to get started. Here are the three latest editions.
+
+<!-- recent-reports:start -->
+- [2026-12-19](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-19.md) · scrcpy, Deskflow, RustDesk, Sunshine, Moonlight PC
+- [2026-12-16](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-16.md) · pnpm, Vite, Zod, ESLint, Prettier
+- [2026-12-15](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-15.md) · SumatraPDF, PDF.js, pdfplumber, PyMuPDF, pdfmake
+<!-- recent-reports:end -->
+
+[Browse the archive](https://github.com/yirenyinjiuzui/high-star-news) · [中文导读](https://github.com/yirenyinjiuzui/high-star-news/blob/main/README.zh-CN.md)
