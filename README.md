@@ -8,9 +8,11 @@ What if two tabs save the same profile revision? One save succeeds (200) and the
 
 [Concurrent save test](https://github.com/yirenyinjiuzui/Jobwork/blob/1b8e33d7cb1936fc7900aa46b1c9a8cd583bccc1/tests/test_server.py#L685-L701) · [Manual edit protection](https://github.com/yirenyinjiuzui/Jobwork/blob/1b8e33d7cb1936fc7900aa46b1c9a8cd583bccc1/tests/test_ui.mjs#L531-L569) · [Agent review rules](https://github.com/yirenyinjiuzui/Jobwork/blob/1b8e33d7cb1936fc7900aa46b1c9a8cd583bccc1/skills/job-workbench-review/SKILL.md)
 
-### BugScope Nexus · Java defect prediction
+### [BugScope Nexus](https://github.com/yirenyinjiuzui/bugscope-nexus) · Java defect prediction
 
-For my undergraduate capstone, I built a bilingual FastAPI and Streamlit app that scores Java commits for review. Across three runs on 656 JDT commits, **71.7%** of the highest-risk quarter carried defect labels, compared with **50.6%** overall.
+For my undergraduate capstone, I built a bilingual FastAPI and Streamlit app that scores Java commits for review. In three separate offline runs on 656 JDT commits, **71.7%** of the highest-risk quarter carried defect labels, compared with **50.6%** overall.
+
+[Run the demo](https://github.com/yirenyinjiuzui/bugscope-nexus#run-the-demo) · [Experiment results](https://github.com/yirenyinjiuzui/bugscope-nexus#if-you-can-review-one-commit-in-four) · [Check the numbers](https://github.com/yirenyinjiuzui/bugscope-nexus#check-the-numbers)
 
 ### [High Star News](https://github.com/yirenyinjiuzui/high-star-news) · Open-source guides
 
