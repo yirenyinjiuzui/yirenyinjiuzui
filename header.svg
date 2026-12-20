@@ -1,27 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="t d">
-<title id="t">Jianheng Qiao · AI engineering in Hong Kong</title>
-<desc id="d">Jobwork handles two concurrent saves from one revision. One succeeds with HTTP 200. The conflicting write gets HTTP 409.</desc>
-<defs><pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#6282ad" opacity=".42"/></pattern></defs>
-<rect width="1200" height="284" fill="#0c203b" rx="14"/>
-<rect x="597" y="14" width="584" height="256" fill="url(#dots)"/>
-<g font-family="Consolas, Liberation Mono, monospace" font-size="20" font-weight="bold">
-<path d="M51 60h24m-12-12v24M86 60h24" stroke="#7fe1d2" stroke-width="4"/>
-<text x="127" y="67" fill="#89e7d7" letter-spacing="2">HONG KONG</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-labelledby="name scene">
+<title id="name">Jianheng Qiao · Hong Kong</title>
+<desc id="scene">AI engineering and model evaluation. A red-sailed junk crosses Victoria Harbour as lights come on in the skyline.</desc>
+<defs>
+  <linearGradient id="dusk" x2="0" y2="1">
+    <stop stop-color="#172954"/><stop offset=".33" stop-color="#67598f"/><stop offset=".61" stop-color="#eb8b87"/><stop offset=".78" stop-color="#ffd296"/>
+  </linearGradient>
+  <linearGradient id="haze">
+    <stop stop-color="#091a32"/><stop offset=".34" stop-color="#0b1f3a" stop-opacity=".98"/><stop offset=".61" stop-color="#132953" stop-opacity=".53"/><stop offset=".79" stop-color="#232558" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sea" x2="0" y2="1">
+    <stop stop-color="#437698"/><stop offset=".45" stop-color="#214268"/><stop offset="1" stop-color="#0b203f"/>
+  </linearGradient>
+  <linearGradient id="sun" x2="0" y2="1">
+    <stop stop-color="#fff5ca"/><stop offset="1" stop-color="#ffc28b"/>
+  </linearGradient>
+  <linearGradient id="sail" x2=".9" y2=".2">
+    <stop stop-color="#dc4553"/><stop offset="1" stop-color="#ff9869"/>
+  </linearGradient>
+  <linearGradient id="glass">
+    <stop stop-color="#6ca4c0"/><stop offset=".25" stop-color="#424d79"/><stop offset=".74" stop-color="#192a51"/><stop offset="1" stop-color="#9b7592"/>
+  </linearGradient>
+  <pattern id="lights" width="17" height="19" patternUnits="userSpaceOnUse">
+    <path stroke="#e4b28a" stroke-width="2" d="M1 2h3m2 0h3m2 6h3M1 14h3m7 0h3"/>
+    <path stroke="#83bdcf" stroke-width="2" d="M11 2h3M1 8h3m2 6h3"/>
+  </pattern>
+  <pattern id="floors" width="20" height="6" patternUnits="userSpaceOnUse">
+    <path stroke="#93c9db" stroke-width="1.35" d="M0 2h12m1 0h6"/>
+  </pattern>
+  <path id="waterfront" d="M572 240v-19h34v-6h13v-12h17v13h24v-19h13v3h8v20h12v-31h18v31h14v-26h10v-16h18v30h11v-17h13v30h17v-20h16v-8h11v17h24v-7h34v8h9v-23h12v-6h18v39h33v-10h16v-14h17v19h21v-19h19v10h15v-24h15v30h19v-2h16v-33h24v20h14v-13h16v13h9v-10h21v52Z"/>
+  <clipPath id="frame"><rect width="1200" height="312" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <path fill="url(#dusk)" d="M0 0h1200v312H0z"/>
+  <circle cx="910" cy="142" r="77" fill="#ffc697" opacity=".1"/>
+  <circle cx="910" cy="142" r="62" fill="url(#sun)"/>
+  <path fill="#ffc29e" opacity=".56" d="M824 139l64-2 34 2-23 2h-80zm86 16 73-2 36 3-99 1zm-131-42 29-1 26 1-43 2z"/>
+  <path fill="#a96381" d="M540 193l72-35 22-3 25-16 23 4 41-21 39 20 12-3 29 21 22-7 34 18 36-6 53-28 17 2 42-28 52 22 39-12 29 18 48-25 35 6v135H540Z"/>
+  <path fill="#554c79" d="M524 199l72-29 22 5 79-31 32 8 26 15 27-1 33 20 53-11 25 7 44-18 25 3 36-14 18-14 36 10 18-6 37 15 24-10 36-24 40 22v94H524Z"/>
+  <path fill="#233860" d="M521 214l85-17 37-14 39 5 28-12 86 24 29-10 47 11 65-23 44 2 14-9 31-5 33-16 18 9 29-10 32 13 23-8 54-13v109H521Z"/>
+  <g fill="#182c50">
+    <path d="M648 233v-67h19v-9h13v78m27 0v-78h15v-6h11v84m34 0V135h20v99m9 0v-70h12v-5h12v75m18 1v-55h17v55m58 0v-85h25v85m41 0v-99h21v99m44 0v-62h18v62m56 0v-86h17v-11h11v96m38 0V130h24v105"/>
+    <path stroke="#20375e" stroke-width="2" d="M676 159v-17m106-6v-21m211 31v-24m146 22v-22"/>
+  </g>
+  <path fill="url(#floors)" opacity=".56" d="M714 158h12v41h-12zM767 136h15v54h-15zM799 169h15v26h-15zM917 157h18v60h-18zM982 139h14v63h-14zM1177 134h14v77h-14z"/>
+  <!-- Two International Finance Centre -->
+  <path fill="url(#glass)" d="M811 225V102l4-29 5-8h4v-6h11v6h5l5 9 4 28v123Z"/>
+  <path d="M816 200V94l4-23m3 127V69m6 121V63m7 133V69m7 123V91l-3-17" fill="none" stroke="#89c8e6" stroke-width="1.45"/>
+  <path fill="#162647" d="M828 64h7v9h-7zM811 106h38v3h-38zm0 40h38v3h-38zm0 40h38v3h-38z"/>
+  <path fill="url(#floors)" opacity=".44" d="M816 84h27v110h-27z"/>
+  <path fill="#182844" d="M854 232v-50l5-9h19l6 9v50z"/>
+  <path fill="url(#lights)" d="M858 183h22v34h-22z"/>
+  <!-- Bank of China Tower -->
+  <path fill="#172644" d="M1011 224V106l14 12V67l29 28v42l14 13v74Z"/>
+  <path fill="#46658c" d="M1012 107l28 27-28 28zm14-38 27 27-27 25zm15 67 26 26-26 26zm-29 28 28 28-28 28z"/>
+  <path d="M1025 67V38m7 38V46" stroke="#2b375d" stroke-width="2.6"/>
+  <path fill="none" stroke="#afdeeb" stroke-width="2" d="M1011 219V106l57 56-55 56m12-99V67l29 28v41l14 14v69m-15-124-28 27m-13 40 28-28v83m-28-55 55 55"/>
+  <path d="M1025 38v-3m7 11v-3" stroke="#ffd8b0" stroke-width="3"/>
+  <path fill="#172747" d="M1080 217v-96h12v-9h21v9h9v96z"/>
+  <path fill="url(#floors)" d="M1084 127h33v72h-33z"/>
+  <path d="M1092 122h19m-19-6h19" stroke="#ffd4a6" stroke-width="2.5"/>
+  <path fill="#142745" d="M1149 215v-97l12-29 10 29v97z"/>
+  <path d="M1161 89V61m-8 65h14m-14 6h14m-14 6h14m-14 6h14" stroke="#92a9ce" stroke-width="2"/>
+  <use xlink:href="#waterfront" fill="#0c1d37"/>
+  <use xlink:href="#waterfront" fill="url(#lights)" opacity=".71"/>
+  <path fill="#0c1d37" d="M560 222h238l29 7h40l44-11h48l18 7h194l29-5v22H559Z"/>
+  <path fill="#ffce97" d="M754 230h43v2h-43zm256 0h67v2h-67zm82 1h80v2h-80zm-165-7h25v2h-25z"/>
+  <path fill="url(#sea)" d="M0 237h1200v75H0z"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#89bfdd" opacity=".52" stroke-width="2.3" d="M660 251h58m-100 20h88m-189 26h123m191-55h29m-51 7h18m-13 6h27m-39 9h30m-7 9h27m-85 12h47m-25 15h46m76-7h84m-134-19h24m103-28h88m-79 8h62m-80 9h27m-10 13h52m-63 5h35m15-16h44m-51 31h22m-313-8h49"/>
+    <path stroke="#ffb387" stroke-width="2" opacity=".85" d="M882 240h65m-52 5h77m-101 4h46m14 1h20m-48 5h38m-69 6h41m16 8h23m-65 5h44m-27 8h21m-42 17h31m199-59h44m-32 7h50m-54 5h21m-34 8h34m-19 9h29m7 2h30m-74 8h20m-26 11h39"/>
+  </g>
+  <path fill="url(#haze)" d="M0 0h1200v312H0z"/>
+  <g fill="#c1ddfa">
+    <circle cx="562" cy="52" r="1.7"/><circle cx="762" cy="34" r="1.2"/><circle cx="1183" cy="23" r="1.6"/>
+    <circle cx="858" cy="31" r="1.4"/><circle cx="677" cy="35" r="1.3"/><circle cx="610" cy="99" r="1.3"/>
+    <path d="M657 65l1.6 6.5L665 73l-6.4 1.6L657 81l-1.6-6.4L649 73l6.4-1.5zm429-41 1.2 4.8L1092 30l-4.8 1.2L1086 36l-1.2-4.8L1080 30l4.8-1.2z"/>
+  </g>
+  <path d="M697 109q10-3 15 4 3-9 14-11m-2-17q6-2 10 2 2-6 9-7m-6 36q7-3 10 1 2-6 8-7" fill="none" stroke="#0d1f40" stroke-width="2.7" stroke-linecap="round"/>
+  <!-- Harbour junk -->
+  <path stroke="#88c6d9" stroke-linecap="round" stroke-width="2.6" d="M653 271h92m5 0h12m13 0h39"/>
+  <path fill="#0a1830" d="M661 243l50 9 31 2 43-7q-8 14-25 21h-69q-15-4-30-25z"/>
+  <path d="M690 247v-53m40 60v-97m30 96v-65" stroke="#08182b" stroke-width="3"/>
+  <path fill="url(#sail)" d="M730 160q-32 32-29 77l37 4q-19-42-8-81m-40 39q-19 17-17 37l22 2q-9-17-5-39m70-7q-20 18-19 48l28-5q-13-23-9-43"/>
+  <path d="M718 177l10 3m-17 9 16 4m-21 10 23 4m-27 10 30 4m-31 7 34 4m-56-18 10 1m-14 8 16 2m53 0 19-3m-15-8 12-3" fill="none" stroke="#822942" stroke-width="1.7"/>
+  <path fill="#ffd49f" d="M681 253h14v3h-14zm18 2h6v3h-6zm10 1h5v3h-5zm14 2h19v3h-19z"/>
+  <path d="M689 275h49m-27 6h44m-32 7h14m-42 4h30" stroke="#f3806b" opacity=".62" stroke-width="2.4" stroke-linecap="round"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path fill="#ffae87" d="M56 66a11 11 0 1 1 22 0q0 7-11 18-11-11-11-18m7 0a4 4 0 1 0 8 0 4 4 0 1 0-8 0" fill-rule="evenodd"/>
+    <text x="94" y="78" font-size="24" fill="#ffd2ae" font-weight="700" letter-spacing="4.5">HONG KONG</text>
+    <text x="50" y="176" fill="#ffffff" font-size="82" letter-spacing="-3.2" font-weight="700">Jianheng Qiao</text>
+    <text x="55" y="241" fill="#cae4f5" font-size="33" letter-spacing="-.45">AI engineering &amp; model evaluation</text>
+  </g>
 </g>
-<text x="47" y="159" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700" fill="#fff" font-size="72" letter-spacing="-2.6">Jianheng Qiao</text>
-<text x="52" y="222" fill="#d0dcf2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30">AI engineering &amp; model evaluation</text>
-<g fill="none" stroke-linecap="round" stroke-width="5">
-<path d="M633 140H737" stroke="#c0cfee"/>
-<path d="M737 140C818 140 777 72 862 72H978" stroke="#7fe1d2"/>
-<path d="M737 140C818 140 777 208 862 208H978" stroke="#ffb17c"/>
-<circle cx="651" cy="140" r="11" stroke="#c0cfee" fill="#0c203b"/>
-<circle cx="737" cy="140" r="11" stroke="#c0cfee" fill="#0c203b"/>
-<circle cx="863" cy="72" r="10" stroke="#7fe1d2" fill="#0c203b"/>
-<circle cx="863" cy="208" r="10" stroke="#ffb17c" fill="#0c203b"/>
-</g>
-<g font-family="Consolas, Liberation Mono, monospace" font-weight="bold" font-size="27">
-<rect x="971" y="41" width="158" height="62" fill="#7fe1d2" rx="31"/>
-<rect x="971" y="177" width="158" height="62" fill="#ffb17c" rx="31"/>
-<path d="M1002 72l8 8 15-17m-21 137 16 16m0-16-16 16" fill="none" stroke="#0c203b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1044" y="81" fill="#0c203b">200</text><text x="1044" y="217" fill="#0c203b">409</text>
-</g></svg>
+</svg>
