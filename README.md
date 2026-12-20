@@ -29,9 +29,9 @@ For offline use, extract a ZIP and open `explore.html` (or `demo.html` for Insta
 I write short guides in English and Chinese to help people choose open-source tools.
 
 <!-- recent-reports:start -->
+- [2026-12-20](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-20.md) · AnythingLLM, RAGFlow, Dify, LlamaIndex, Ragas
 - [2026-12-19](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-19.md) · scrcpy, Deskflow, RustDesk, Sunshine, Moonlight PC
 - [2026-12-16](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-16.md) · pnpm, Vite, Zod, ESLint, Prettier
-- [2026-12-15](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-15.md) · SumatraPDF, PDF.js, pdfplumber, PyMuPDF, pdfmake
 <!-- recent-reports:end -->
 
 [Browse the archive](https://github.com/yirenyinjiuzui/high-star-news) · [中文导读](https://github.com/yirenyinjiuzui/high-star-news/blob/main/README.zh-CN.md)
