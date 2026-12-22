@@ -42,9 +42,9 @@ Download a ZIP, extract it and open `explore.html` (`demo.html` for Instance Sea
 I publish bilingual guides to open-source tools in [High Star News](https://github.com/yirenyinjiuzui/high-star-news).
 
 <!-- recent-reports:start -->
+- [2026-12-22](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-22.md) · Formbricks, Grist, NocoDB, listmonk, Jitsi Meet
 - [2026-12-21](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-21.md) · Notepad++, Visual Studio Code, Zed, Helix, Neovim
 - [2026-12-20](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-20.md) · AnythingLLM, RAGFlow, Dify, LlamaIndex, Ragas
-- [2026-12-19](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-19.md) · scrcpy, Deskflow, RustDesk, Sunshine, Moonlight PC
 <!-- recent-reports:end -->
 
 [Browse the archive](https://github.com/yirenyinjiuzui/high-star-news) · [中文导读](https://github.com/yirenyinjiuzui/high-star-news/blob/main/README.zh-CN.md)
