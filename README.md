@@ -42,9 +42,9 @@ Download a ZIP, extract it and open `explore.html` (`demo.html` for Instance Sea
 I publish bilingual guides to open-source tools in [High Star News](https://github.com/yirenyinjiuzui/high-star-news).
 
 <!-- recent-reports:start -->
+- [2027-01-02](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2027-01-02.md) · Click, Typer, Textual, Poetry, pipx
 - [2026-12-31](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-31.md) · FullCalendar, date-fns, Day.js, Luxon, Pendulum
 - [2026-12-30](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-30.md) · Dark Reader, Vimium, SingleFile, Refined GitHub, Bitwarden
-- [2026-12-29](https://github.com/yirenyinjiuzui/high-star-news/blob/main/reports/2026-12-29.md) · Hello Algo, Python, The Modern JavaScript Tutorial, Rustlings, Learn Git Branching
 <!-- recent-reports:end -->
 
 [Browse the archive](https://github.com/yirenyinjiuzui/high-star-news) · [中文导读](https://github.com/yirenyinjiuzui/high-star-news/blob/main/README.zh-CN.md)
